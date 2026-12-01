@@ -9,7 +9,7 @@ except FileNotFoundError:
     print("Nie pliku")
 
 #jeden
-jeden, dwa, trzy = sorted(set(cyfry), key=cyfry.count, reverse=False)[:3]
+jeden, dwa, trzy = sorted(set(cyfry), key=cyfry.count, reverse=True)[:3]
 print(jeden * dwa * trzy)
 
 #dwa
