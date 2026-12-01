@@ -6,7 +6,7 @@ try:
             cyfry = [int(cyfra) for cyfra in number.read().split()]
             print(cyfry)
 except FileNotFoundError:
-    print("Brak pliku")
+    print("Brak pliku!")
 
 #jeden
 jeden, dwa, trzy = sorted(set(cyfry), key=cyfry.count, reverse=True)[:3]
