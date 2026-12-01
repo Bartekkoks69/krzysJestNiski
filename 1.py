@@ -6,7 +6,12 @@ try:
             cyfry = [int(cyfra) for cyfra in number.read().split()]
             print(cyfry)
 except FileNotFoundError:
-    print("Nie pliku.")
+    print("Nie pliku")
 
+#jeden
+jeden, dwa, trzy = sorted(set(cyfry), key=cyfry.count, reverse=False)[:3]
+print(jeden * dwa * trzy)
+
+#dwa
 jeden, dwa, trzy = sorted(set(cyfry), key=cyfry.count, reverse=False)[:3]
 print(jeden * dwa * trzy)
